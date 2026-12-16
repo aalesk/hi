@@ -1,1 +1,2 @@
-# hi
+# idk how to make this pretty im sorry
+IF THERES SOMEONE OUT THERE WILLING TO TEACH ME OR HELP ME WITH CODING THAT WOULD BE AWESOME i'll might be awkward tho...
